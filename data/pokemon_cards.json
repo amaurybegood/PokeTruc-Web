@@ -22089,5 +22089,529 @@
       "Expansion Stamp",
       "Expansion Stamp (Staff)"
     ]
+  },
+  {
+    "pokemonId": 26,
+    "name": "Sun & Moon Promos",
+    "imageName": "26_Raichu_smp_SM72",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇮🇩",
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹",
+      "🇪🇸"
+    ],
+    "year": 2016,
+    "artist": "Akira Komayama",
+    "setNumber": "SMP SM72",
+    "series": "Sun & Moon",
+    "releaseProduct": "Crimson Invasion Prerelease / Crimson Invasion Prerelease Kit",
+    "releaseDate": "2017-10-20",
+    "energyType": "Lightning",
+    "stage": "stage1",
+    "variants": [
+      "Expansion Stamp",
+      "Expansion Stamp (Staff)"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 4.68,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SM-Black-Star-Promos/Alolan-Raichu-SM72"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 26,
+    "name": "Sun & Moon Promos",
+    "imageName": "26_Raichu_smp_SM213",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹"
+    ],
+    "year": 2016,
+    "artist": "5ban Graphics",
+    "setNumber": "SMP SM213",
+    "series": "Sun & Moon",
+    "releaseProduct": "Hidden Fates Collection—Raichu-GX / Hidden Fates Tin: Raichu",
+    "releaseDate": "2019-11-01",
+    "energyType": "Lightning",
+    "stage": "stage1",
+    "variants": [
+      "Holo",
+      "Jumbo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 3.37,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SM-Black-Star-Promos/Raichu-GX-SM213"
+      },
+      "tcgplayer": {
+        "price": 2.02,
+        "url": "https://www.tcgplayer.com/product/205168"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 26,
+    "name": "HS Trainer Kit: Raichu Half Deck",
+    "imageName": "26_Raichu_tk4b_19",
+    "rarity": "No Rarity",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇫🇷",
+      "🇮🇹"
+    ],
+    "year": 2010,
+    "artist": "match",
+    "setNumber": "TK4B 19",
+    "series": "Trainer Kits",
+    "releaseDate": "2010-05-12",
+    "energyType": "Lightning",
+    "stage": "stage1",
+    "variants": [
+      "Normal"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 2.72,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/HS-Trainer-Kit/Raichu-V1-TK4yellow-19"
+      },
+      "tcgplayer": {
+        "price": 6.33,
+        "url": "https://www.tcgplayer.com/product/88520"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 26,
+    "name": "Black & White Promos",
+    "imageName": "26_Raichu_jpn_bwp_152",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇯🇵"
+    ],
+    "year": 2010,
+    "artist": "Mizue",
+    "setNumber": "BWP 152",
+    "series": "Black & White",
+    "releaseDate": "2010-12-17",
+    "energyType": "Lightning",
+    "stage": "stage1",
+    "variants": [
+      "Pokémon Card Game Classroom"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 121.26,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/BW-Promos/Raichu"
+      }
+    },
+    "pricesDate": "2026-11-03"
+  },
+  {
+    "pokemonId": 26,
+    "name": "Vending Machine Expansion Sheet 2: Red",
+    "imageName": "26_Raichu_jpn_vses2_13",
+    "rarity": "Uncommon",
+    "description": "",
+    "languages": [
+      "🇯🇵"
+    ],
+    "year": 1998,
+    "artist": "Atsuko Nishida",
+    "setNumber": "VSES2 13",
+    "series": "Unnumbered Releases",
+    "releaseProduct": "Quick Starter Gift Set: Red Deck",
+    "releaseDate": "1998-12-04",
+    "energyType": "Lightning",
+    "stage": "stage1",
+    "variants": [
+      "Glossy",
+      "Quick Starter Gift Set"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 110.81,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Expansion-Sheet/Raichu"
+      },
+      "tcgplayer": {
+        "price": 96.54,
+        "url": "https://www.tcgplayer.com/product/617496"
+      }
+    },
+    "pricesDate": "2026-11-03"
+  },
+  {
+    "pokemonId": 28,
+    "name": "Sun & Moon Promos",
+    "imageName": "28_Sandslash_smp_SM18",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹",
+      "🇪🇸"
+    ],
+    "year": 2016,
+    "artist": "TOKIYA",
+    "setNumber": "SMP SM18",
+    "series": "Sun & Moon",
+    "releaseProduct": "Guardians Rising Prerelease Kit / Guardians Rising Prerelease",
+    "releaseDate": "2017-04-21",
+    "energyType": "Water",
+    "stage": "stage1",
+    "variants": [
+      "Expansion Stamp",
+      "Expansion Stamp (Staff)"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 25.21,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SM-Black-Star-Promos/Alolan-Sandslash-SM18"
+      },
+      "tcgplayer": {
+        "price": 22.37,
+        "url": "https://www.tcgplayer.com/product/131091"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 36,
+    "name": "Mega Evolution Promos",
+    "imageName": "36_Clefable_mep_72",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹",
+      "🇪🇸"
+    ],
+    "year": 2025,
+    "artist": "aky CG Works",
+    "setNumber": "MEP 72",
+    "series": "Mega Evolution",
+    "releaseProduct": "Mega Moonlit Tins",
+    "releaseDate": "2026-06-04",
+    "energyType": "Psychic",
+    "stage": "stage1",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 1.01,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/MEP-Black-Star-Promos/Mega-Clefable-ex-MEP072"
+      },
+      "tcgplayer": {
+        "price": 0.56,
+        "url": "https://www.tcgplayer.com/product/696607"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 115,
+    "name": "Mega Evolution Promos",
+    "imageName": "115_Kangaskhan_mep_25",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇫🇷",
+      "🇮🇹"
+    ],
+    "year": 2025,
+    "artist": "5ban Graphics",
+    "setNumber": "MEP 25",
+    "series": "Mega Evolution",
+    "releaseProduct": "Mega Kangaskhan ex Premium Collection",
+    "releaseDate": "2025-12-05",
+    "energyType": "Colorless",
+    "stage": "basic",
+    "variants": [
+      "Holo",
+      "Jumbo (Lenticular)"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 1.88,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/MEP-Black-Star-Promos/Mega-Kangaskhan-ex-V1-MEP025"
+      },
+      "tcgplayer": {
+        "price": 1.34,
+        "url": "https://www.tcgplayer.com/product/668509"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 130,
+    "name": "Sun & Moon Promos",
+    "imageName": "130_Gyarados_smp_SM212",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹"
+    ],
+    "year": 2016,
+    "artist": "5ban Graphics",
+    "setNumber": "SMP SM212",
+    "series": "Sun & Moon",
+    "releaseProduct": "Hidden Fates Tin: Gyarados / Hidden Fates Collection—Gyarados-GX",
+    "releaseDate": "2019-09-05",
+    "energyType": "Water",
+    "stage": "stage1",
+    "variants": [
+      "Holo",
+      "Jumbo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 3.5,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SM-Black-Star-Promos/Gyarados-GX-V1-SM212"
+      },
+      "tcgplayer": {
+        "price": 3.34,
+        "url": "https://www.tcgplayer.com/product/197875"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 133,
+    "name": "Pokémon Futsal",
+    "imageName": "133_Eevee_fut20_2",
+    "rarity": "No Rarity",
+    "description": "",
+    "languages": [
+      "🇬🇧"
+    ],
+    "year": 2020,
+    "artist": "The Pokémon Company Art Team",
+    "setNumber": "FUT20 2",
+    "series": "Miscellaneous Collections",
+    "releaseProduct": "Pokémon TCG Purchase Gift (GAME 🇬🇧)",
+    "releaseDate": "2020-09-10",
+    "energyType": "Colorless",
+    "stage": "basic",
+    "variants": [
+      "Normal"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 88.52,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Futsal-Promos/Eevee-on-the-Ball-FUT2002"
+      },
+      "tcgplayer": {
+        "price": 104.39,
+        "url": "https://www.tcgplayer.com/product/223760"
+      }
+    },
+    "pricesDate": "2026-11-03"
+  },
+  {
+    "pokemonId": 151,
+    "name": "XY Promos",
+    "imageName": "151_Mew_xyp_XY126",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧"
+    ],
+    "year": 2013,
+    "artist": "Eske Yoshinob",
+    "setNumber": "XYP XY126",
+    "series": "XY",
+    "releaseProduct": "Super-Premium Collection—Mew and Mewtwo",
+    "releaseDate": "2016-09-13",
+    "energyType": "Psychic",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 493.96,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/XY-Black-Star-Promos/Mew-EX-XYPR126"
+      },
+      "tcgplayer": {
+        "price": 252.44,
+        "url": "https://www.tcgplayer.com/product/123434"
+      }
+    },
+    "pricesDate": "2026-11-03"
+  },
+  {
+    "pokemonId": 196,
+    "name": "Call of Legends",
+    "imageName": "196_Espeon_col1_4",
+    "rarity": "Holo Rare",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹"
+    ],
+    "year": 2011,
+    "artist": "match",
+    "setNumber": "COL1 4",
+    "series": "HeartGold & SoulSilver",
+    "releaseDate": "2011-02-09",
+    "energyType": "Psychic",
+    "stage": "stage1",
+    "variants": [
+      "Holo",
+      "Reverse Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 60.47,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Call-of-Legends/Espeon-CL4"
+      },
+      "tcgplayer": {
+        "price": 65.8,
+        "url": "https://www.tcgplayer.com/product/85324?Printing=Reverse+Holofoil"
+      },
+      "ebay": {
+        "price": 47.23,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Call+of+Legends+Espeon+4&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 245,
+    "name": "Sun & Moon Promos",
+    "imageName": "245_Suicune_smp_SM149",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹",
+      "🇪🇸"
+    ],
+    "year": 2016,
+    "artist": "Kouki Saitou",
+    "setNumber": "SMP SM149",
+    "series": "Sun & Moon",
+    "releaseProduct": "Lost Thunder Build & Battle Box / Lost Thunder Prerelease",
+    "releaseDate": "2018-10-19",
+    "energyType": "Water",
+    "stage": "basic",
+    "variants": [
+      "Expansion Stamp",
+      "Expansion Stamp (Staff)"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 14.52,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SM-Black-Star-Promos/Suicune-SM149"
+      },
+      "tcgplayer": {
+        "price": 17.09,
+        "url": "https://www.tcgplayer.com/product/158255"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 445,
+    "name": "Diamond & Pearl Promos",
+    "imageName": "445_Garchomp_dpp_DP46",
+    "rarity": "Promo",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹",
+      "🇪🇸"
+    ],
+    "year": 2007,
+    "artist": "Shizurow",
+    "setNumber": "DPP DP46",
+    "series": "Diamond & Pearl",
+    "releaseProduct": "2009 Fall Collector's Tin: Garchomp",
+    "releaseDate": "2009-09-01",
+    "energyType": "Colorless",
+    "stage": "stage2",
+    "variants": [
+      "Cosmos Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 22.78,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/DP-Black-Star-Promos/Garchomp-C-LVX-DPPRDP46"
+      },
+      "tcgplayer": {
+        "price": 123.92,
+        "url": "https://www.tcgplayer.com/product/85630"
+      }
+    },
+    "pricesDate": "2026-11-03",
+    "region": "western"
+  },
+  {
+    "pokemonId": 445,
+    "name": "Terastal Gathering",
+    "imageName": "445_Garchomp_scn_csv95_45",
+    "rarity": "Double Rare",
+    "description": "",
+    "languages": [
+      "🇨🇳"
+    ],
+    "year": 2026,
+    "artist": "",
+    "setNumber": "CSV95 45",
+    "series": "Scarlet & Violet",
+    "releaseDate": "2026-06-12",
+    "energyType": "Water",
+    "stage": "stage2",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 0.12,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Terastal-Gathering/Garchomp-ex-CSV95C045"
+      },
+      "ebay": {
+        "price": 1.99,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+CSV9.5C+Garchomp+Ex+45&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-11-03"
   }
 ]

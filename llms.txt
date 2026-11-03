@@ -1,8 +1,8 @@
 # PokéTruc
 
-> PokéTruc is a free, fan-made, ad-free catalogue of region- and language-exclusive Pokémon Trading Card Game (TCG) illustrations — cards whose artwork was only ever printed in a single language, or in a single region (Western-only or Asian-only). It lists 766 such cards across 204 Pokémon (Generations 1, 2, 3, 4, 5, 6, 7, 8, 9), published from 1996 to 2026.
+> PokéTruc is a free, fan-made, ad-free catalogue of region- and language-exclusive Pokémon Trading Card Game (TCG) illustrations — cards whose artwork was only ever printed in a single language, or in a single region (Western-only or Asian-only). It lists 781 such cards across 204 Pokémon (Generations 1, 2, 3, 4, 5, 6, 7, 8, 9), published from 1996 to 2026.
 
-The site has 5 interface languages (English, French, Japanese, Korean, Chinese). Each Pokémon has its own page listing its exclusive cards grouped by exclusivity category, with year, artist, and a source link (e.g. Bulbapedia, PokeBeach) where available. Exclusivity breakdown: 551 Japanese-exclusive, 76 Western-exclusive, 61 Chinese-exclusive, 35 English-exclusive, 24 Asian-exclusive, 4 Korean-exclusive, 4 Indonesian-exclusive, 2 German-exclusive, 2 Spanish-exclusive, 2 French-exclusive, 2 Portuguese-exclusive, 1 Italian-exclusive, 1 Polish-exclusive, 1 Russian-exclusive. Created by Begooderrr (https://www.reddit.com/user/Begooderrr/); source code at https://github.com/amaurybegood/PokeTruc-Web.
+The site has 5 interface languages (English, French, Japanese, Korean, Chinese). Each Pokémon has its own page listing its exclusive cards grouped by exclusivity category, with year, artist, and a source link (e.g. Bulbapedia, PokeBeach) where available. Exclusivity breakdown: 553 Japanese-exclusive, 86 Western-exclusive, 62 Chinese-exclusive, 37 English-exclusive, 24 Asian-exclusive, 4 Korean-exclusive, 4 Indonesian-exclusive, 2 German-exclusive, 2 Spanish-exclusive, 2 French-exclusive, 2 Portuguese-exclusive, 1 Italian-exclusive, 1 Polish-exclusive, 1 Russian-exclusive. Created by Begooderrr (https://www.reddit.com/user/Begooderrr/); source code at https://github.com/amaurybegood/PokeTruc-Web.
 
 ## Main pages
 
@@ -36,9 +36,9 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Fearow](https://poketruc.com/pokemon/fearow/): 4 exclusive cards
 - [Arbok](https://poketruc.com/pokemon/arbok/): 2 exclusive cards
 - [Pikachu](https://poketruc.com/pokemon/pikachu/): 153 exclusive cards
-- [Raichu](https://poketruc.com/pokemon/raichu/): 4 exclusive cards
+- [Raichu](https://poketruc.com/pokemon/raichu/): 9 exclusive cards
 - [Sandshrew](https://poketruc.com/pokemon/sandshrew/): 2 exclusive cards
-- [Sandslash](https://poketruc.com/pokemon/sandslash/): 1 exclusive card
+- [Sandslash](https://poketruc.com/pokemon/sandslash/): 2 exclusive cards
 - [Nidoran♀](https://poketruc.com/pokemon/nidoranf/): 1 exclusive card
 - [Nidorina](https://poketruc.com/pokemon/nidorina/): 1 exclusive card
 - [Nidoqueen](https://poketruc.com/pokemon/nidoqueen/): 1 exclusive card
@@ -46,7 +46,7 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Nidorino](https://poketruc.com/pokemon/nidorino/): 1 exclusive card
 - [Nidoking](https://poketruc.com/pokemon/nidoking/): 1 exclusive card
 - [Clefairy](https://poketruc.com/pokemon/clefairy/): 3 exclusive cards
-- [Clefable](https://poketruc.com/pokemon/clefable/): 2 exclusive cards
+- [Clefable](https://poketruc.com/pokemon/clefable/): 3 exclusive cards
 - [Vulpix](https://poketruc.com/pokemon/vulpix/): 7 exclusive cards
 - [Ninetales](https://poketruc.com/pokemon/ninetales/): 3 exclusive cards
 - [Jigglypuff](https://poketruc.com/pokemon/jigglypuff/): 1 exclusive card
@@ -119,7 +119,7 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Rhydon](https://poketruc.com/pokemon/rhydon/): 3 exclusive cards
 - [Chansey](https://poketruc.com/pokemon/chansey/): 3 exclusive cards
 - [Tangela](https://poketruc.com/pokemon/tangela/): 3 exclusive cards
-- [Kangaskhan](https://poketruc.com/pokemon/kangaskhan/): 3 exclusive cards
+- [Kangaskhan](https://poketruc.com/pokemon/kangaskhan/): 4 exclusive cards
 - [Horsea](https://poketruc.com/pokemon/horsea/): 1 exclusive card
 - [Seadra](https://poketruc.com/pokemon/seadra/): 1 exclusive card
 - [Staryu](https://poketruc.com/pokemon/staryu/): 2 exclusive cards
@@ -130,10 +130,10 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Pinsir](https://poketruc.com/pokemon/pinsir/): 2 exclusive cards
 - [Tauros](https://poketruc.com/pokemon/tauros/): 4 exclusive cards
 - [Magikarp](https://poketruc.com/pokemon/magikarp/): 5 exclusive cards
-- [Gyarados](https://poketruc.com/pokemon/gyarados/): 8 exclusive cards
+- [Gyarados](https://poketruc.com/pokemon/gyarados/): 9 exclusive cards
 - [Lapras](https://poketruc.com/pokemon/lapras/): 5 exclusive cards
 - [Ditto](https://poketruc.com/pokemon/ditto/): 2 exclusive cards
-- [Eevee](https://poketruc.com/pokemon/eevee/): 21 exclusive cards
+- [Eevee](https://poketruc.com/pokemon/eevee/): 22 exclusive cards
 - [Vaporeon](https://poketruc.com/pokemon/vaporeon/): 3 exclusive cards
 - [Jolteon](https://poketruc.com/pokemon/jolteon/): 5 exclusive cards
 - [Flareon](https://poketruc.com/pokemon/flareon/): 4 exclusive cards
@@ -151,19 +151,19 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Dragonair](https://poketruc.com/pokemon/dragonair/): 2 exclusive cards
 - [Dragonite](https://poketruc.com/pokemon/dragonite/): 4 exclusive cards
 - [Mewtwo](https://poketruc.com/pokemon/mewtwo/): 7 exclusive cards
-- [Mew](https://poketruc.com/pokemon/mew/): 11 exclusive cards
+- [Mew](https://poketruc.com/pokemon/mew/): 12 exclusive cards
 - [Totodile](https://poketruc.com/pokemon/totodile/): 3 exclusive cards
 - [Croconaw](https://poketruc.com/pokemon/croconaw/): 3 exclusive cards
 - [Feraligatr](https://poketruc.com/pokemon/feraligatr/): 2 exclusive cards
 - [Pichu](https://poketruc.com/pokemon/pichu/): 16 exclusive cards
-- [Espeon](https://poketruc.com/pokemon/espeon/): 4 exclusive cards
+- [Espeon](https://poketruc.com/pokemon/espeon/): 5 exclusive cards
 - [Umbreon](https://poketruc.com/pokemon/umbreon/): 6 exclusive cards
 - [Dunsparce](https://poketruc.com/pokemon/dunsparce/): 2 exclusive cards
 - [Scizor](https://poketruc.com/pokemon/scizor/): 3 exclusive cards
 - [Shuckle](https://poketruc.com/pokemon/shuckle/): 1 exclusive card
 - [Raikou](https://poketruc.com/pokemon/raikou/): 1 exclusive card
 - [Entei](https://poketruc.com/pokemon/entei/): 5 exclusive cards
-- [Suicune](https://poketruc.com/pokemon/suicune/): 3 exclusive cards
+- [Suicune](https://poketruc.com/pokemon/suicune/): 4 exclusive cards
 - [Lugia](https://poketruc.com/pokemon/lugia/): 7 exclusive cards
 - [Ho-Oh](https://poketruc.com/pokemon/ho-oh/): 3 exclusive cards
 - [Celebi](https://poketruc.com/pokemon/celebi/): 6 exclusive cards
@@ -184,7 +184,7 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Piplup](https://poketruc.com/pokemon/piplup/): 3 exclusive cards
 - [Bidoof](https://poketruc.com/pokemon/bidoof/): 1 exclusive card
 - [Bibarel](https://poketruc.com/pokemon/bibarel/): 1 exclusive card
-- [Garchomp](https://poketruc.com/pokemon/garchomp/): 1 exclusive card
+- [Garchomp](https://poketruc.com/pokemon/garchomp/): 3 exclusive cards
 - [Munchlax](https://poketruc.com/pokemon/munchlax/): 7 exclusive cards
 - [Lucario](https://poketruc.com/pokemon/lucario/): 14 exclusive cards
 - [Tangrowth](https://poketruc.com/pokemon/tangrowth/): 2 exclusive cards
