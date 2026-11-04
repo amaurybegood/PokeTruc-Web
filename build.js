@@ -179,6 +179,9 @@ function cardPreloadHref(imageName) {
 
 const LANGS = ['en', 'fr', 'ja', 'ko', 'zh'];
 
+// Ko-fi page (e.g. 'https://ko-fi.com/poketruc'). Empty = footer link hidden.
+const KOFI_URL = 'https://ko-fi.com/poketruc';
+
 // HTML lang attribute (zh uses zh-Hans for simplified Chinese).
 const HTML_LANG = { en: 'en', fr: 'fr', ja: 'ja', ko: 'ko', zh: 'zh-Hans' };
 
@@ -385,6 +388,9 @@ const LANG = {
       `Exclusive Pokémon TCG card illustrations for ${name} (#${pad(id)}). Unique artwork only released in one language or region.`,
     noscript: 'JavaScript is required for the live Pokédex grid above. You can still browse every Pokémon below.',
     footerCopyright: '© 2026 - 3590 PokéTruc. Fan-made and ad-free. Not affiliated with Nintendo, Creatures Inc., GAME FREAK or The Pokémon Company. No personal data collected.',
+    footerSupport: 'Enjoy the site? Help cover the domain on Ko-fi ☕',
+    supportHeading: 'Support the site',
+    supportBody: 'PokéTruc is free and ad-free. If you’d like to help cover the domain name, you can do so on Ko-fi.',
     langSwitcherLabel: 'Language',
     themeToggleLabel: 'Toggle dark mode',
     searchLabel: 'Search',
@@ -528,6 +534,9 @@ const LANG = {
       `Illustrations exclusives de cartes Pokémon TCG pour ${name} (#${pad(id)}). Artwork unique disponible dans une seule langue ou région.`,
     noscript: "JavaScript est nécessaire pour la grille dynamique du Pokédex. Vous pouvez tout de même parcourir tous les Pokémon ci-dessous.",
     footerCopyright: '© 2026 - 3590 PokéTruc. Site fan, sans publicité. Non affilié à Nintendo, Creatures Inc., GAME FREAK ou The Pokémon Company. Aucune donnée personnelle collectée.',
+    footerSupport: 'Le site vous plaît ? Aidez à payer le nom de domaine sur Ko-fi ☕',
+    supportHeading: 'Soutenir le site',
+    supportBody: 'PokéTruc est gratuit et sans publicité. Si vous voulez aider à payer le nom de domaine, c’est possible sur Ko-fi.',
     langSwitcherLabel: 'Langue',
     themeToggleLabel: 'Basculer le mode sombre',
     searchLabel: 'Rechercher',
@@ -670,6 +679,9 @@ const LANG = {
       `${name}（#${pad(id)}）の限定ポケモンTCGカードイラスト。1つの言語または地域でのみ発行された独自イラストです。`,
     noscript: 'JavaScriptが無効です。動的なポケモン一覧は表示されませんが、下のリストからすべてのポケモンを閲覧できます。',
     footerCopyright: '© 2026 - 3590 PokéTruc。広告なしのファン制作サイトです。任天堂、クリーチャーズ、ゲームフリーク、株式会社ポケモンとは無関係です。個人データは収集していません。',
+    footerSupport: 'サイトを気に入っていただけたら、Ko-fiでドメイン費用のご支援をお願いします ☕',
+    supportHeading: 'サイトを支援する',
+    supportBody: 'PokéTrucは無料・広告なしのサイトです。ドメイン費用をご支援いただける場合は、Ko-fiからお願いします。',
     langSwitcherLabel: '言語',
     themeToggleLabel: 'ダークモードを切り替え',
     searchLabel: '検索',
@@ -812,6 +824,9 @@ const LANG = {
       `${name}(#${pad(id)})의 한정 포켓몬 TCG 카드 일러스트. 한 가지 언어 또는 한 지역으로만 발매된 독점 일러스트입니다.`,
     noscript: 'JavaScript가 비활성화되어 있어 동적 포켓몬 그리드는 표시되지 않습니다. 아래 목록에서 모든 포켓몬을 확인할 수 있습니다.',
     footerCopyright: '© 2026 - 3590 PokéTruc. 광고 없는 팬 제작 사이트입니다. Nintendo, Creatures Inc., GAME FREAK, The Pokémon Company와 무관합니다. 개인 데이터를 수집하지 않습니다.',
+    footerSupport: '사이트가 마음에 드셨다면 Ko-fi에서 도메인 비용을 후원해 주세요 ☕',
+    supportHeading: '사이트 후원하기',
+    supportBody: 'PokéTruc은 무료이며 광고가 없습니다. 도메인 비용을 후원하고 싶으시다면 Ko-fi에서 하실 수 있습니다.',
     langSwitcherLabel: '언어',
     themeToggleLabel: '다크 모드 전환',
     searchLabel: '검색',
@@ -954,6 +969,9 @@ const LANG = {
       `${name}（#${pad(id)}）的独占宝可梦 TCG 卡牌插画。仅在单一语言或单一地区发行的独家插画。`,
     noscript: '您的浏览器已禁用 JavaScript，无法显示动态宝可梦网格。您仍可在下方浏览所有宝可梦。',
     footerCopyright: '© 2026 - 3590 PokéTruc。无广告的粉丝制作网站，与任天堂、Creatures Inc.、GAME FREAK 及株式会社宝可梦无关。不收集任何个人数据。',
+    footerSupport: '喜欢本站？欢迎在 Ko-fi 上支持域名费用 ☕',
+    supportHeading: '支持本站',
+    supportBody: 'PokéTruc 免费且无广告。如果您愿意帮助支付域名费用，可以通过 Ko-fi 支持。',
     langSwitcherLabel: '语言',
     themeToggleLabel: '切换深色模式',
     searchLabel: '搜索',
@@ -1345,6 +1363,7 @@ function headerBlock(lang, currentPath, kind) {
       <a href="${pathRoot(lang)}"${current('index')}>${escapeHtml(L.pokedex)}</a>
       <a href="${pathTrainers(lang)}"${current('trainers')}>${escapeHtml(L.trainers)}</a>
       <a href="${pathInfo(lang)}"${current('info')}>${escapeHtml(L.info)}</a>
+      ${KOFI_URL ? `<a class="nav-support" href="${escapeHtml(KOFI_URL)}" data-umami-event="kofi" data-umami-event-from="nav" target="_blank" rel="noopener" title="${escapeHtml(L.supportHeading)}" aria-label="${escapeHtml(`${L.supportHeading} (${L.opensInNewTab})`)}"><span class="nav-support-label">${escapeHtml(L.supportHeading)} </span>☕</a>` : ''}
     </nav>
     <div class="header-tools">
       <details class="lang-picker">
@@ -1367,6 +1386,7 @@ function headerBlock(lang, currentPath, kind) {
         <a href="${pathRoot(lang)}?view=cards"><span>${escapeHtml(L.allCards)}</span><span class="site-menu-count">${cards.length}</span></a>
         <a href="${pathTrainers(lang)}"${current('trainers')}><span>${escapeHtml(L.trainers)}</span><span class="site-menu-count">${trainerCards.length}</span></a>
         <a href="${pathInfo(lang)}"${current('info')}><span>${escapeHtml(L.info)}</span></a>
+        ${KOFI_URL ? `<a href="${escapeHtml(KOFI_URL)}" data-umami-event="kofi" data-umami-event-from="menu" target="_blank" rel="noopener"><span>${escapeHtml(L.supportHeading)} ☕<span class="visually-hidden"> (${escapeHtml(L.opensInNewTab)})</span></span><span class="site-menu-count" aria-hidden="true">↗</span></a>` : ''}
       </nav>
       <section class="site-menu-section">
         <h2 class="menu-eyebrow">${escapeHtml(L.menuLanguage)}</h2>
@@ -1390,7 +1410,7 @@ function footerBlock(lang, currentPath, kind) {
   return `  <footer class="site-footer">
     <div class="footer-note">
       <img src="/logo.webp" alt="" width="28" height="28" loading="lazy">
-      <p>${escapeHtml(L.footerCopyright)}</p>
+      <p>${escapeHtml(L.footerCopyright)}${KOFI_URL ? `<a class="footer-support" href="${escapeHtml(KOFI_URL)}" data-umami-event="kofi" data-umami-event-from="footer" rel="noopener" target="_blank">${escapeHtml(L.footerSupport)}<span class="visually-hidden"> (${escapeHtml(L.opensInNewTab)})</span></a>` : ''}</p>
     </div>
     <nav class="footer-langs" aria-label="${escapeHtml(L.langNavAria)}">
       ${langLinks}
@@ -1884,21 +1904,20 @@ ${news.map((item, i) => renderNewsItem(item, lang, i === 0)).join('\n')}
 // Picks 3 random Pokémon cards for the hero on every visit. Runs inline right
 // after the panel, before first paint, so there is no flash; the data/hero.json
 // cards stay in the HTML for no-JS visitors and crawlers. Compact pool:
-// p = [slug, localized name] per Pokémon, c = [imageName, p index, year, tag].
+// p = [slug, localized name] per Pokémon, c = [imageName, p index, year].
 function heroShuffleScript(lang) {
   const withCards = pokemonsWithCards;
   const index = new Map(withCards.map((p, i) => [p.id, i]));
   const pool = {
     p: withCards.map(p => [slugify(p.name.en), p.name[NAME_FIELD[lang]] || p.name.en]),
-    c: cards.map(c => [c.imageName, index.get(c.pokemonId), cardYear(c), exclusivityTag(c, lang)]),
+    c: cards.map(c => [c.imageName, index.get(c.pokemonId), cardYear(c)]),
   };
   // The deal button only exists with JS: it draws 3 other cards, sends the
   // shown ones down into the deck and deals the new ones back in.
   const label = JSON.stringify(LANG[lang].heroDeal); // fixed UI string, no markup
   return `
       <script>(function () {
-        var d = ${JSON.stringify(pool).replace(/</g, '\\u003c')};
-        var panel = document.currentScript.previousElementSibling;
+        var d = ${JSON.stringify(pool).replace(/</g, '\\u003c')};        var panel = document.currentScript.previousElementSibling;
         var CLS = ['hero-card-front', 'hero-card-left', 'hero-card-right'];
         var ROT = [0, -9, 8]; // the CSS --rot of each slot
         var DX = [0, 58, -58]; // % of a card width from its slot to the panel centre
@@ -1931,9 +1950,7 @@ function heroShuffleScript(lang) {
           });
           // p = [front, left, right]; the caption reads left to right.
           var names = [p[1], p[0], p[2]].filter(Boolean).map(who).filter(function (n, i, a) { return a.indexOf(n) === i; }).join(' · ');
-          var sameTag = p.every(function (c) { return c[3] === p[0][3]; });
-          panel.querySelector('.hero-caption').innerHTML = '<span>' + esc(names) + '</span>'
-            + (sameTag ? '<span class="tag">' + esc(p[0][3]) + '</span>' : '');
+          panel.querySelector('.hero-caption').innerHTML = '<span>' + esc(names) + '</span>';
         }
         show(pick());
         if (!links[0] || !links[0].animate || d.c.length < 6) return;
@@ -1989,9 +2006,6 @@ function buildHeroHTML(lang) {
     const [front] = heroCards;
     // Caption reads left to right: left card, front card, right card.
     const names = [...new Set([heroCards[1], heroCards[0], heroCards[2]].filter(Boolean).map(c => cardDisplayName(lang, c)))].join(' · ');
-    // One tag only when all 3 cards share an exclusivity group.
-    const keys = new Set(heroCards.map(exclusivityKey));
-    const tag = keys.size === 1 ? `<span class="tag">${escapeHtml(exclusivityTag(front, lang))}</span>` : '';
     // Each card links to its own page.
     const img = (c, cls, i) => `<a class="hero-card ${cls}" href="${cardLink(lang, c)}"><img ${cardSrcAttrs(c.imageName, i ? '190px' : '210px')} alt="${escapeHtml(`${cardDisplayName(lang, c)}, ${c.releaseProduct || c.name}, ${cardYear(c)}`)}"${i ? ' loading="lazy"' : ' fetchpriority="high"'} decoding="async"></a>`;
     // Side cards first so the front card paints on top.
@@ -2000,7 +2014,7 @@ function buildHeroHTML(lang) {
       <div class="hero-panel">
         ${sides}
         ${img(front, 'hero-card-front', 0)}
-        <span class="hero-caption"><span>${escapeHtml(names)}</span>${tag}</span>
+        <span class="hero-caption"><span>${escapeHtml(names)}</span></span>
       </div>${heroShuffleScript(lang)}`;
   }
 
@@ -2322,7 +2336,7 @@ function infoPageHTML(lang) {
     `<a href="${SKETCHDEX_URL}" target="_blank" rel="noopener">Sketchdex${extSuffix}</a>` +
     `${escapeHtml(L.creditsSketchAfter)}</p>`;
 
-  const toc = [['about', L.aboutHeading], ['faq', FAQ_HEADING[lang]], ['credits', L.creditsHeading], ['source', L.sourceCodeHeading], ['contact', L.contactHeading]];
+  const toc = [['about', L.aboutHeading], ['faq', FAQ_HEADING[lang]], ['credits', L.creditsHeading], ['source', L.sourceCodeHeading], ...(KOFI_URL ? [['support', L.supportHeading]] : []), ['contact', L.contactHeading]];
 
   return `<!DOCTYPE html>
 <html lang="${HTML_LANG[lang]}">
@@ -2373,6 +2387,11 @@ ${headerBlock(lang, '', 'info')}
           <p>${escapeHtml(L.sourceCodeBefore.replace(/\s*[:：]\s*$/, '.'))}</p>
           <a class="mono" href="${GITHUB_REPO_URL}" target="_blank" rel="noopener">github.com/amaurybegood/PokeTruc-Web${extSuffix}</a>
         </section>
+        ${KOFI_URL ? `<section id="support" class="info-card info-card--wide" aria-labelledby="support-title">
+          <h2 id="support-title">${escapeHtml(L.supportHeading)}</h2>
+          <p>${escapeHtml(L.supportBody)}</p>
+          <a class="footer-support" href="${escapeHtml(KOFI_URL)}" data-umami-event="kofi" data-umami-event-from="info" target="_blank" rel="noopener">${escapeHtml(KOFI_URL.replace(/^https?:\/\//, ''))} ☕${extSuffix}</a>
+        </section>` : ''}
       </div>
 
       <section id="contact" class="info-contact" aria-labelledby="contact-title">

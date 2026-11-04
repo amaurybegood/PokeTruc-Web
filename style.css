@@ -274,6 +274,11 @@ h1, h2, h3 { font-family: var(--font-display); }
   .site-nav { gap: 20px; }
   .kbd-hint { display: none; }
 }
+.site-nav > a { white-space: nowrap; }
+/* Narrow desktop: ☕ only, the accessible name comes from aria-label. */
+@media (max-width: 1399px) { .nav-support-label { display: none; } }
+/* Below 1000px the search field is already tight: footer + Info page cover it. */
+@media (max-width: 999px) { .nav-support { display: none; } }
 
 .kbd-hint {
   font-family: var(--font-mono);
@@ -776,6 +781,19 @@ main {
   line-height: 1.5;
 }
 
+.footer-support {
+  display: block;
+  width: fit-content;
+  margin-top: 10px;
+  padding: 7px 16px;
+  border-radius: 18px; /* not 999px: the label wraps to 2 lines on phones */
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.footer-support:hover { text-decoration: underline; }
+
 .footer-langs {
   display: flex;
   flex-wrap: wrap;
@@ -1081,7 +1099,6 @@ h1 .eyebrow { display: block; line-height: normal; text-wrap: wrap; }
   font-size: 13px;
   font-weight: 600;
 }
-.hero-caption .tag { border: 1.5px solid var(--on-accent); border-radius: 5px; padding: 2px 7px; }
 
 /* Deal button, added by the hero script (JS only). */
 .hero-deal {
@@ -1520,7 +1537,6 @@ body.view-cards .chip:not([aria-pressed="true"]) { background: var(--bg); }
   .hero-card { border-radius: 7px; box-shadow: 0 12px 24px rgba(28, 26, 22, 0.28); }
   .hero-caption { left: 16px; right: 16px; bottom: 14px; font-size: 12px; }
   .hero-deal { top: 10px; right: 10px; }
-  .hero-caption .tag { font-size: 11px; }
   .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 0; }
   .hero-stats dt { font-size: 13px; }
   .hero-stats dd { font-size: 28px; }
@@ -2188,6 +2204,8 @@ main.nf { max-width: none; padding-inline: 0; }
 .info-body .info-card h2 { font-size: 22px; color: var(--ink); }
 .info-card a { color: var(--link); overflow-wrap: anywhere; }
 .info-card .mono { font-size: 13px; }
+.info-card--wide { grid-column: 1 / -1; }
+.info-card a.footer-support { margin-top: 0; color: var(--on-accent); }
 .info-contact {
   display: flex;
   align-items: center;
