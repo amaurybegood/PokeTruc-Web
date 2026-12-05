@@ -22613,5 +22613,322 @@
       }
     },
     "pricesDate": "2026-11-03"
+  },
+  {
+    "pokemonId": 196,
+    "name": "Tag All Stars",
+    "imageName": "196_Espeon_jpn_sm12a_212",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳"
+    ],
+    "year": 2019,
+    "artist": "5ban Graphics",
+    "region": "asian",
+    "setNumber": "SM12A 212"
+  },
+  {
+    "pokemonId": 746,
+    "name": "Tag All Stars",
+    "imageName": "746_Wishiwashi_jpn_sm12a_211",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳",
+      "🇮🇩"
+    ],
+    "year": 2019,
+    "artist": "sadaji",
+    "setNumber": "SM12A 211",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Water",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 6.64,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Wishiwashi-GX-V3-sm12a211"
+      },
+      "tcgplayer": {
+        "price": 30.09,
+        "url": "https://www.tcgplayer.com/product/572864"
+      },
+      "ebay": {
+        "price": 14.99,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Japanese+Tag+All+Stars+Wishiwashi+GX+211&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 709,
+    "name": "Tag All Stars",
+    "imageName": "709_Trevenant_jpn_sm12a_213",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳",
+      "🇮🇩"
+    ],
+    "year": 2019,
+    "artist": "5ban Graphics",
+    "setNumber": "SM12A 213",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Psychic",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 32.5,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Trevenant-Dusknoir-GX-V4-sm12a213"
+      },
+      "tcgplayer": {
+        "price": 38.24,
+        "url": "https://www.tcgplayer.com/product/572866"
+      },
+      "ebay": {
+        "price": 32.86,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Japanese+Tag+All+Stars+Trevenant++Dusknoir+GX+213&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 461,
+    "name": "Tag All Stars",
+    "imageName": "461_Weavile_jpn_sm12a_216",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳"
+    ],
+    "year": 2019,
+    "artist": "aky CG Works",
+    "setNumber": "SM12A 216",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Darkness",
+    "stage": "stage1",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 16.75,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Weavile-GX-V2-sm12a216"
+      },
+      "tcgplayer": {
+        "price": 30.63,
+        "url": "https://www.tcgplayer.com/product/572869"
+      },
+      "ebay": {
+        "price": 23.6,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Japanese+Tag+All+Stars+Weavile+GX+216&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 809,
+    "name": "Tag All Stars",
+    "imageName": "809_Melmetal_jpn_sm12a_217",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳"
+    ],
+    "year": 2019,
+    "artist": "sadaji",
+    "setNumber": "SM12A 217",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Metal",
+    "stage": "stage1",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 10.66,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Melmetal-GX-V2-sm12a217"
+      },
+      "tcgplayer": {
+        "price": 16.89,
+        "url": "https://www.tcgplayer.com/product/572870"
+      },
+      "ebay": {
+        "price": 14.09,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Japanese+Tag+All+Stars+Melmetal+GX+217&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 175,
+    "name": "Tag All Stars",
+    "imageName": "175_Togepi_jpn_sm12a_218",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳",
+      "🇮🇩"
+    ],
+    "year": 2019,
+    "artist": "5ban Graphics",
+    "setNumber": "SM12A 218",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Fairy",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 150.77,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Togepi-Cleffa-Igglybuff-GX-V4-sm12a218"
+      },
+      "tcgplayer": {
+        "price": 110.73,
+        "url": "https://www.tcgplayer.com/product/572871"
+      },
+      "ebay": {
+        "price": 100.03,
+        "url": "https://www.ebay.com/sch/Togepi++Cleffa++Igglybuff+GX+218+Pokemon+Japanese+Tag+All+Stars"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 477,
+    "name": "Tag All Stars",
+    "imageName": "477_Dusknoir_jpn_sm12a_213",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳",
+      "🇮🇩"
+    ],
+    "year": 2019,
+    "artist": "5ban Graphics",
+    "setNumber": "SM12A 213",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Psychic",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 32.5,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Trevenant-Dusknoir-GX-V4-sm12a213"
+      },
+      "tcgplayer": {
+        "price": 38.24,
+        "url": "https://www.tcgplayer.com/product/572866"
+      },
+      "ebay": {
+        "price": 32.86,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Japanese+Tag+All+Stars+Trevenant++Dusknoir+GX+213&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 173,
+    "name": "Tag All Stars",
+    "imageName": "173_Cleffa_jpn_sm12a_218",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳",
+      "🇮🇩"
+    ],
+    "year": 2019,
+    "artist": "5ban Graphics",
+    "setNumber": "SM12A 218",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Fairy",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 150.77,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Togepi-Cleffa-Igglybuff-GX-V4-sm12a218"
+      },
+      "tcgplayer": {
+        "price": 110.73,
+        "url": "https://www.tcgplayer.com/product/572871"
+      },
+      "ebay": {
+        "price": 100.03,
+        "url": "https://www.ebay.com/sch/Togepi++Cleffa++Igglybuff+GX+218+Pokemon+Japanese+Tag+All+Stars"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
+  },
+  {
+    "pokemonId": 174,
+    "name": "Tag All Stars",
+    "imageName": "174_Igglybuff_jpn_sm12a_218",
+    "rarity": "Rainbow Rare",
+    "description": "",
+    "languages": [
+      "🇯🇵",
+      "🇨🇳",
+      "🇮🇩"
+    ],
+    "year": 2019,
+    "artist": "5ban Graphics",
+    "setNumber": "SM12A 218",
+    "series": "Sun & Moon",
+    "releaseDate": "2019-10-04",
+    "energyType": "Fairy",
+    "stage": "basic",
+    "variants": [
+      "Holo"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 150.77,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Tag-All-Stars/Togepi-Cleffa-Igglybuff-GX-V4-sm12a218"
+      },
+      "tcgplayer": {
+        "price": 110.73,
+        "url": "https://www.tcgplayer.com/product/572871"
+      },
+      "ebay": {
+        "price": 100.03,
+        "url": "https://www.ebay.com/sch/Togepi++Cleffa++Igglybuff+GX+218+Pokemon+Japanese+Tag+All+Stars"
+      }
+    },
+    "pricesDate": "2026-12-05",
+    "region": "asian"
   }
 ]

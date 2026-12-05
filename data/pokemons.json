@@ -2015,6 +2015,45 @@
     "researchStatus": "done"
   },
   {
+    "id": 173,
+    "name": {
+      "en": "Cleffa",
+      "fr": "Mélo",
+      "jp": "ピィ",
+      "ko": "삐",
+      "zh": "皮宝宝"
+    },
+    "imageName": "cleffa",
+    "generation": 2,
+    "researchStatus": "in_progress"
+  },
+  {
+    "id": 174,
+    "name": {
+      "en": "Igglybuff",
+      "fr": "Toudoudou",
+      "jp": "ププリン",
+      "ko": "푸푸린",
+      "zh": "宝宝丁"
+    },
+    "imageName": "igglybuff",
+    "generation": 2,
+    "researchStatus": "in_progress"
+  },
+  {
+    "id": 175,
+    "name": {
+      "en": "Togepi",
+      "fr": "Togepi",
+      "jp": "トゲピー",
+      "ko": "토게피",
+      "zh": "波克比"
+    },
+    "imageName": "togepi",
+    "generation": 2,
+    "researchStatus": "in_progress"
+  },
+  {
     "id": 196,
     "name": {
       "en": "Espeon",
@@ -2418,6 +2457,19 @@
     "researchStatus": "done"
   },
   {
+    "id": 461,
+    "name": {
+      "en": "Weavile",
+      "fr": "Dimoret",
+      "jp": "マニューラ",
+      "ko": "포푸니라",
+      "zh": "玛狃拉"
+    },
+    "imageName": "weavile",
+    "generation": 4,
+    "researchStatus": "in_progress"
+  },
+  {
     "id": 465,
     "name": {
       "en": "Tangrowth",
@@ -2468,6 +2520,19 @@
     "imageName": "glaceon",
     "generation": 4,
     "researchStatus": "done"
+  },
+  {
+    "id": 477,
+    "name": {
+      "en": "Dusknoir",
+      "fr": "Noctunoir",
+      "jp": "ヨノワール",
+      "ko": "야느와르몽",
+      "zh": "黑夜魔灵"
+    },
+    "imageName": "dusknoir",
+    "generation": 4,
+    "researchStatus": "in_progress"
   },
   {
     "id": 494,
@@ -2548,6 +2613,19 @@
     "researchStatus": "done"
   },
   {
+    "id": 709,
+    "name": {
+      "en": "Trevenant",
+      "fr": "Desséliande",
+      "jp": "オーロット",
+      "ko": "대로트",
+      "zh": "朽木妖"
+    },
+    "imageName": "trevenant",
+    "generation": 6,
+    "researchStatus": "in_progress"
+  },
+  {
     "id": 711,
     "name": {
       "en": "Gourgeist",
@@ -2572,6 +2650,19 @@
     "imageName": "diancie",
     "generation": 6,
     "researchStatus": "done"
+  },
+  {
+    "id": 746,
+    "name": {
+      "en": "Wishiwashi",
+      "fr": "Froussardine",
+      "jp": "ヨワシ",
+      "ko": "약어리",
+      "zh": "弱丁鱼"
+    },
+    "imageName": "wishiwashi",
+    "generation": 7,
+    "researchStatus": "in_progress"
   },
   {
     "id": 777,
@@ -2611,6 +2702,19 @@
     "imageName": "zeraora",
     "generation": 7,
     "researchStatus": "done"
+  },
+  {
+    "id": 809,
+    "name": {
+      "en": "Melmetal",
+      "fr": "Melmetal",
+      "jp": "メルメタル",
+      "ko": "멜메탈",
+      "zh": "美录梅塔"
+    },
+    "imageName": "melmetal",
+    "generation": 7,
+    "researchStatus": "in_progress"
   },
   {
     "id": 840,

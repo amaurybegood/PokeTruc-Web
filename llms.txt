@@ -1,8 +1,8 @@
 # PokéTruc
 
-> PokéTruc is a free, fan-made, ad-free catalogue of region- and language-exclusive Pokémon Trading Card Game (TCG) illustrations — cards whose artwork was only ever printed in a single language, or in a single region (Western-only or Asian-only). It lists 781 such cards across 204 Pokémon (Generations 1, 2, 3, 4, 5, 6, 7, 8, 9), published from 1996 to 2026.
+> PokéTruc is a free, fan-made, ad-free catalogue of region- and language-exclusive Pokémon Trading Card Game (TCG) illustrations — cards whose artwork was only ever printed in a single language, or in a single region (Western-only or Asian-only). It lists 790 such cards across 212 Pokémon (Generations 1, 2, 3, 4, 5, 6, 7, 8, 9), published from 1996 to 2026.
 
-The site has 5 interface languages (English, French, Japanese, Korean, Chinese). Each Pokémon has its own page listing its exclusive cards grouped by exclusivity category, with year, artist, and a source link (e.g. Bulbapedia, PokeBeach) where available. Exclusivity breakdown: 553 Japanese-exclusive, 86 Western-exclusive, 62 Chinese-exclusive, 37 English-exclusive, 24 Asian-exclusive, 4 Korean-exclusive, 4 Indonesian-exclusive, 2 German-exclusive, 2 Spanish-exclusive, 2 French-exclusive, 2 Portuguese-exclusive, 1 Italian-exclusive, 1 Polish-exclusive, 1 Russian-exclusive. Created by Begooderrr (https://www.reddit.com/user/Begooderrr/); source code at https://github.com/amaurybegood/PokeTruc-Web.
+The site has 5 interface languages (English, French, Japanese, Korean, Chinese). Each Pokémon has its own page listing its exclusive cards grouped by exclusivity category, with year, artist, and a source link (e.g. Bulbapedia, PokeBeach) where available. Exclusivity breakdown: 553 Japanese-exclusive, 86 Western-exclusive, 62 Chinese-exclusive, 37 English-exclusive, 33 Asian-exclusive, 4 Korean-exclusive, 4 Indonesian-exclusive, 2 German-exclusive, 2 Spanish-exclusive, 2 French-exclusive, 2 Portuguese-exclusive, 1 Italian-exclusive, 1 Polish-exclusive, 1 Russian-exclusive. Created by Begooderrr (https://www.reddit.com/user/Begooderrr/); source code at https://github.com/amaurybegood/PokeTruc-Web.
 
 ## Main pages
 
@@ -156,7 +156,10 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Croconaw](https://poketruc.com/pokemon/croconaw/): 3 exclusive cards
 - [Feraligatr](https://poketruc.com/pokemon/feraligatr/): 2 exclusive cards
 - [Pichu](https://poketruc.com/pokemon/pichu/): 16 exclusive cards
-- [Espeon](https://poketruc.com/pokemon/espeon/): 5 exclusive cards
+- [Cleffa](https://poketruc.com/pokemon/cleffa/): 1 exclusive card
+- [Igglybuff](https://poketruc.com/pokemon/igglybuff/): 1 exclusive card
+- [Togepi](https://poketruc.com/pokemon/togepi/): 1 exclusive card
+- [Espeon](https://poketruc.com/pokemon/espeon/): 6 exclusive cards
 - [Umbreon](https://poketruc.com/pokemon/umbreon/): 6 exclusive cards
 - [Dunsparce](https://poketruc.com/pokemon/dunsparce/): 2 exclusive cards
 - [Scizor](https://poketruc.com/pokemon/scizor/): 3 exclusive cards
@@ -187,21 +190,26 @@ The site has 5 interface languages (English, French, Japanese, Korean, Chinese).
 - [Garchomp](https://poketruc.com/pokemon/garchomp/): 3 exclusive cards
 - [Munchlax](https://poketruc.com/pokemon/munchlax/): 7 exclusive cards
 - [Lucario](https://poketruc.com/pokemon/lucario/): 14 exclusive cards
+- [Weavile](https://poketruc.com/pokemon/weavile/): 1 exclusive card
 - [Tangrowth](https://poketruc.com/pokemon/tangrowth/): 2 exclusive cards
 - [Magmortar](https://poketruc.com/pokemon/magmortar/): 5 exclusive cards
 - [Leafeon](https://poketruc.com/pokemon/leafeon/): 3 exclusive cards
 - [Glaceon](https://poketruc.com/pokemon/glaceon/): 1 exclusive card
+- [Dusknoir](https://poketruc.com/pokemon/dusknoir/): 1 exclusive card
 - [Victini](https://poketruc.com/pokemon/victini/): 5 exclusive cards
 - [Chandelure](https://poketruc.com/pokemon/chandelure/): 2 exclusive cards
 - [Chespin](https://poketruc.com/pokemon/chespin/): 2 exclusive cards
 - [Delphox](https://poketruc.com/pokemon/delphox/): 1 exclusive card
 - [Vivillon](https://poketruc.com/pokemon/vivillon/): 5 exclusive cards
 - [Sylveon](https://poketruc.com/pokemon/sylveon/): 3 exclusive cards
+- [Trevenant](https://poketruc.com/pokemon/trevenant/): 1 exclusive card
 - [Gourgeist](https://poketruc.com/pokemon/gourgeist/): 1 exclusive card
 - [Diancie](https://poketruc.com/pokemon/diancie/): 1 exclusive card
+- [Wishiwashi](https://poketruc.com/pokemon/wishiwashi/): 1 exclusive card
 - [Togedemaru](https://poketruc.com/pokemon/togedemaru/): 1 exclusive card
 - [Mimikyu](https://poketruc.com/pokemon/mimikyu/): 3 exclusive cards
 - [Zeraora](https://poketruc.com/pokemon/zeraora/): 1 exclusive card
+- [Melmetal](https://poketruc.com/pokemon/melmetal/): 1 exclusive card
 - [Applin](https://poketruc.com/pokemon/applin/): 1 exclusive card
 - [Cramorant](https://poketruc.com/pokemon/cramorant/): 1 exclusive card
 - [Sprigatito](https://poketruc.com/pokemon/sprigatito/): 2 exclusive cards
