@@ -2054,6 +2054,19 @@
     "researchStatus": "in_progress"
   },
   {
+    "id": 194,
+    "name": {
+      "en": "Wooper",
+      "fr": "Axoloto",
+      "jp": "ウパー",
+      "ko": "우파",
+      "zh": "乌波"
+    },
+    "imageName": "wooper",
+    "generation": 2,
+    "researchStatus": "done"
+  },
+  {
     "id": 196,
     "name": {
       "en": "Espeon",
@@ -2076,6 +2089,19 @@
       "zh": "月亮伊布"
     },
     "imageName": "umbreon",
+    "generation": 2,
+    "researchStatus": "done"
+  },
+  {
+    "id": 199,
+    "name": {
+      "en": "Slowking",
+      "fr": "Roigada",
+      "jp": "ヤドキング",
+      "ko": "야도킹",
+      "zh": "呆呆王"
+    },
+    "imageName": "slowking",
     "generation": 2,
     "researchStatus": "done"
   },
@@ -2273,6 +2299,19 @@
     "imageName": "whismur",
     "generation": 3,
     "researchStatus": "done"
+  },
+  {
+    "id": 303,
+    "name": {
+      "en": "Mawile",
+      "fr": "Mysdibule",
+      "jp": "クチート",
+      "ko": "입치트",
+      "zh": "大嘴娃"
+    },
+    "imageName": "mawile",
+    "generation": 3,
+    "researchStatus": "in_progress"
   },
   {
     "id": 352,
@@ -2522,6 +2561,19 @@
     "researchStatus": "done"
   },
   {
+    "id": 474,
+    "name": {
+      "en": "Porygon-Z",
+      "fr": "Porygon-Z",
+      "jp": "ポリゴンＺ",
+      "ko": "폴리곤Z",
+      "zh": "多边兽乙型"
+    },
+    "imageName": "porygon-z",
+    "generation": 4,
+    "researchStatus": "done"
+  },
+  {
     "id": 477,
     "name": {
       "en": "Dusknoir",
@@ -2531,6 +2583,19 @@
       "zh": "黑夜魔灵"
     },
     "imageName": "dusknoir",
+    "generation": 4,
+    "researchStatus": "in_progress"
+  },
+  {
+    "id": 491,
+    "name": {
+      "en": "Darkrai",
+      "fr": "Darkrai",
+      "jp": "ダークライ",
+      "ko": "다크라이",
+      "zh": "达克莱伊"
+    },
+    "imageName": "darkrai",
     "generation": 4,
     "researchStatus": "in_progress"
   },
@@ -2648,6 +2713,19 @@
       "zh": "蒂安希"
     },
     "imageName": "diancie",
+    "generation": 6,
+    "researchStatus": "done"
+  },
+  {
+    "id": 720,
+    "name": {
+      "en": "Hoopa",
+      "fr": "Hoopa",
+      "jp": "フーパ",
+      "ko": "후파",
+      "zh": "胡帕"
+    },
+    "imageName": "hoopa",
     "generation": 6,
     "researchStatus": "done"
   },

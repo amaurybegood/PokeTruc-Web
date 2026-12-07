@@ -1,5 +1,15 @@
 [
   {
+    "title": "Mega Mawile ex",
+    "code": "CM1C 237/189",
+    "set": "Soaring Above the Rest",
+    "imageName": "303_Mawile_scn_cm1c_237",
+    "languages": ["🇨🇳"],
+    "year": 2027,
+    "note": "Chinese-exclusive Special Illustration Rare",
+    "link": "/pokemon/mawile/#303_Mawile_scn_cm1c_237"
+  },
+  {
     "title": "Misty's Psyduck",
     "code": "CBB7C 0307",
     "set": "Gem Pack Vol. 7",
@@ -48,15 +58,5 @@
     "year": 2026,
     "note": "Chinese-exclusive card",
     "link": "/trainers/#brock_csv10c_276"
-  },
-  {
-    "title": "Sylveon ex",
-    "code": "CSV9.5C 234",
-    "set": "Terastal Gathering",
-    "imageName": "700_Sylveon_scn_csv95_234",
-    "languages": ["🇨🇳"],
-    "year": 2026,
-    "note": "Chinese-exclusive card",
-    "link": "/pokemon/sylveon/#700_Sylveon_scn_csv95_234"
   }
 ]

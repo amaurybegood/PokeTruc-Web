@@ -9,6 +9,10 @@ const crypto = require('crypto');
 
 const pokemons = JSON.parse(fs.readFileSync('data/pokemons.json', 'utf8'));
 const cards    = JSON.parse(fs.readFileSync('data/pokemon_cards.json', 'utf8'));
+// ponytail: Tag Team cards are listed once per Pokémon (same name+setNumber, other pokemonId) —
+// totals count the illustration once. O(n²), fine at ~1k cards.
+const uniqueCards = cards.filter((c, i) => !cards.slice(0, i).some(o =>
+  o.name === c.name && o.setNumber === c.setNumber && o.pokemonId !== c.pokemonId));
 // Trainer cards live in their own flat catalogue (no pokemonId). Optional file.
 const trainerCards = (() => {
   try { return JSON.parse(fs.readFileSync('data/trainer_cards.json', 'utf8')); }
@@ -128,7 +132,7 @@ function recordWrite(filePath, content, urlKey) {
 }
 
 const CSS_V = 75;
-const JS_V  = 60;
+const JS_V  = 61;
 
 // Intrinsic image dimensions (AVIF ispe box / PNG IHDR), cached per file.
 // Emitted as width/height attributes so browsers reserve space before the
@@ -164,17 +168,19 @@ function cardSrcAttrs(imageName, sizes) {
   const fullSize = imageSize(full);
   const thumbSize = imageSize(thumb);
   if (!thumbSize || !fullSize || thumbSize.w >= fullSize.w) {
-    return `src="/${full}"${imgSizeAttrs(full)}`;
+    return `src="/${encodeURI(full)}"${imgSizeAttrs(full)}`;
   }
-  return `src="/${thumb}" srcset="/${thumb} ${thumbSize.w}w, /${full} ${fullSize.w}w" sizes="${sizes}"${imgSizeAttrs(full)}`;
+  // encodeURI: a raw space (e.g. "Iron Hands") splits a srcset candidate in two.
+  const [f, t] = [encodeURI(full), encodeURI(thumb)];
+  return `src="/${t}" srcset="/${t} ${thumbSize.w}w, /${f} ${fullSize.w}w" sizes="${sizes}"${imgSizeAttrs(full)}`;
 }
 const GRID_SIZES = '(max-width: 600px) 40vw, 200px';
 
 // LCP preload target for the first grid card: what the srcset actually picks.
 function cardPreloadHref(imageName) {
   return imageSize(`cards/thumbs/${imageName}.avif`)
-    ? `/cards/thumbs/${imageName}.avif`
-    : `/cards/${imageName}.avif`;
+    ? `/cards/thumbs/${encodeURI(imageName)}.avif`
+    : `/cards/${encodeURI(imageName)}.avif`;
 }
 
 const LANGS = ['en', 'fr', 'ja', 'ko', 'zh'];
@@ -1189,12 +1195,12 @@ const HOME_STATS_BUILDERS = {
 
 // Catalogue-wide numbers: home stats sentence and hero stats.
 function homeStats() {
-  const count = cards.length;
-  const years = cards.map(c => c.year);
+  const count = uniqueCards.length;
+  const years = uniqueCards.map(c => c.year);
   const minY = Math.min(...years);
   const maxY = Math.max(...years);
 
-  const byLangRaw = cards.reduce((a, c) => { const k = exclusivityKey(c); a[k] = (a[k] || 0) + 1; return a; }, {});
+  const byLangRaw = uniqueCards.reduce((a, c) => { const k = exclusivityKey(c); a[k] = (a[k] || 0) + 1; return a; }, {});
   const byLang = {};
   for (const l of LANG_INFO) if (byLangRaw[l.flag]) byLang[l.flag] = byLangRaw[l.flag];
 
@@ -1383,7 +1389,7 @@ function headerBlock(lang, currentPath, kind) {
       </div>
       <nav class="site-menu-nav" aria-label="${escapeHtml(L.mainNavAria)}">
         <a href="${pathRoot(lang)}"${current('index')}><span>${escapeHtml(L.pokedex)}</span><span class="site-menu-count">${escapeHtml(L.pokemonCount(pokemonsWithCards.length))}</span></a>
-        <a href="${pathRoot(lang)}?view=cards"><span>${escapeHtml(L.allCards)}</span><span class="site-menu-count">${cards.length}</span></a>
+        <a href="${pathRoot(lang)}?view=cards"><span>${escapeHtml(L.allCards)}</span><span class="site-menu-count">${uniqueCards.length}</span></a>
         <a href="${pathTrainers(lang)}"${current('trainers')}><span>${escapeHtml(L.trainers)}</span><span class="site-menu-count">${trainerCards.length}</span></a>
         <a href="${pathInfo(lang)}"${current('info')}><span>${escapeHtml(L.info)}</span></a>
         ${KOFI_URL ? `<a href="${escapeHtml(KOFI_URL)}" data-umami-event="kofi" data-umami-event-from="menu" target="_blank" rel="noopener"><span>${escapeHtml(L.supportHeading)} ☕<span class="visually-hidden"> (${escapeHtml(L.opensInNewTab)})</span></span><span class="site-menu-count" aria-hidden="true">↗</span></a>` : ''}
@@ -1708,9 +1714,9 @@ function detailPageHTML(lang, pokemon, pkCards, prev, next) {
       // reads for a catalog page — the verbose graph tripled page weight.
       const artwork = {
         "@type": "VisualArtwork",
-        "@id": `${BASE_URL}/cards/${card.imageName}`,
+        "@id": `${BASE_URL}/cards/${encodeURI(card.imageName)}`,
         "name": `${localizedName} — ${card.name}${cardYear(card) ? ` (${cardYear(card)})` : ''}`,
-        "image": `${BASE_URL}/cards/${card.imageName}.avif`,
+        "image": `${BASE_URL}/cards/${encodeURI(card.imageName)}.avif`,
       };
       if (cardYear(card))    artwork.datePublished = String(cardYear(card));
       if (isos.length === 1) artwork.inLanguage = isos[0];
@@ -2200,9 +2206,9 @@ ${scriptTags()}
 // engine citations both consume. Counts are computed from the live catalogue.
 const FAQ_HEADING = { en: 'FAQ', fr: 'Questions fréquentes', ja: 'よくある質問', ko: '자주 묻는 질문', zh: '常见问题' };
 function faqItems(lang) {
-  const n = cards.length;
+  const n = uniqueCards.length;
   const m = new Set(cards.map(c => c.pokemonId)).size;
-  const years = cards.map(c => c.year);
+  const years = uniqueCards.map(c => c.year);
   const minY = Math.min(...years), maxY = Math.max(...years);
   const FAQ = {
     en: [
@@ -2757,14 +2763,14 @@ ${alt}
 // Trainers page
 {
   const urlsByLang = Object.fromEntries(LANGS.map(l => [l, urlForTrainers(l)]));
-  const images = trainerCards.map(c => `${BASE_URL}/cards/${c.imageName}.avif`);
+  const images = trainerCards.map(c => `${BASE_URL}/cards/${encodeURI(c.imageName)}.avif`);
   for (const lang of LANGS) sitemapUrls.push(sitemapEntry(urlsByLang, lang, pathTrainers(lang), { priority: '0.7', changefreq: 'monthly', images }));
 }
 // Pokémon pages
 for (const p of pokemonsWithCards) {
   const slug = slugify(p.name.en);
   const urlsByLang = Object.fromEntries(LANGS.map(l => [l, urlForPokemon(l, slug)]));
-  const images = cardsFor(p.id).map(c => `${BASE_URL}/cards/${c.imageName}.avif`);
+  const images = cardsFor(p.id).map(c => `${BASE_URL}/cards/${encodeURI(c.imageName)}.avif`);
   for (const lang of LANGS) sitemapUrls.push(sitemapEntry(urlsByLang, lang, pathPokemon(lang, slug), { priority: '0.8', changefreq: 'monthly', images }));
 }
 
@@ -2780,13 +2786,13 @@ fs.writeFileSync('sitemap.xml', sitemap, 'utf8');
 // 5) llms.txt — a concise, LLM-friendly map of the site (https://llmstxt.org/).
 //    Regenerated each build so the stats and Pokémon list stay in sync.
 {
-  const byLangRaw = cards.reduce((a, c) => { const k = exclusivityKey(c); a[k] = (a[k] || 0) + 1; return a; }, {});
+  const byLangRaw = uniqueCards.reduce((a, c) => { const k = exclusivityKey(c); a[k] = (a[k] || 0) + 1; return a; }, {});
   const langBreakdown = LANG_INFO
     .filter(l => byLangRaw[l.flag])
     .sort((a, b) => byLangRaw[b.flag] - byLangRaw[a.flag])
     .map(l => `${byLangRaw[l.flag]} ${STATS_LANG_LABEL.en[l.flag]}-exclusive`)
     .join(', ');
-  const years = cards.map(c => c.year);
+  const years = uniqueCards.map(c => c.year);
   const minY = Math.min(...years), maxY = Math.max(...years);
 
   // Generations actually present in the catalogue (no longer hard-coded to Gen 1).
@@ -2807,7 +2813,7 @@ fs.writeFileSync('sitemap.xml', sitemap, 'utf8');
 
   const llms = `# PokéTruc
 
-> PokéTruc is a free, fan-made, ad-free catalogue of region- and language-exclusive Pokémon Trading Card Game (TCG) illustrations — cards whose artwork was only ever printed in a single language, or in a single region (Western-only or Asian-only). It lists ${cards.length} such cards across ${pokemonsWithCards.length} Pokémon (${genLabel}), published from ${minY} to ${maxY}.
+> PokéTruc is a free, fan-made, ad-free catalogue of region- and language-exclusive Pokémon Trading Card Game (TCG) illustrations — cards whose artwork was only ever printed in a single language, or in a single region (Western-only or Asian-only). It lists ${uniqueCards.length} such cards across ${pokemonsWithCards.length} Pokémon (${genLabel}), published from ${minY} to ${maxY}.
 
 The site has 5 interface languages (English, French, Japanese, Korean, Chinese). Each Pokémon has its own page listing its exclusive cards grouped by exclusivity category, with year, artist, and a source link (e.g. Bulbapedia, PokeBeach) where available. Exclusivity breakdown: ${langBreakdown}. Created by Begooderrr (${REDDIT_BEGOODERRR_URL}); source code at ${GITHUB_REPO_URL}.
 

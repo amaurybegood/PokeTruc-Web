@@ -100,6 +100,11 @@ async function loadData() {
   }
 }
 
+// ponytail: Tag Team cards are listed once per Pokémon (same name+setNumber, other pokemonId) —
+// the all-cards view and its counts show the illustration once. Mirror of build.js uniqueCards.
+const dedupe = list => list.filter((c, i) => !list.slice(0, i).some(o =>
+  o.name === c.name && o.setNumber === c.setNumber && o.pokemonId !== c.pokemonId));
+
 function cardsFor(pokemonId, flag) {
   return cards.filter(c => c.pokemonId === pokemonId && (!flag || exclusivityKey(c) === flag));
 }
@@ -108,7 +113,8 @@ function cardsFor(pokemonId, flag) {
 function renderLangFilter() {
   const container = document.getElementById('lang-filter');
   const counts = {};
-  for (const c of cards) { const k = exclusivityKey(c); counts[k] = (counts[k] || 0) + 1; }
+  const unique = dedupe(cards);
+  for (const c of unique) { const k = exclusivityKey(c); counts[k] = (counts[k] || 0) + 1; }
   // Sort by card count (desc); FLAG_ORDER breaks ties (stable sort).
   const flags = FLAG_ORDER.filter(f => counts[f]).sort((a, b) => counts[b] - counts[a]);
   // Single-language groups first, then the multi-language regions after a divider.
@@ -121,7 +127,7 @@ function renderLangFilter() {
   const flagChip = f => chip(FLAG_TO_ISO[f],
     `<span class="chip-flag" aria-hidden="true">${f}</span>${escapeHtml(chipLabel(f))}`, counts[f]);
   container.innerHTML = [
-    chip('', escapeHtml(t('filter.all')), cards.length),
+    chip('', escapeHtml(t('filter.all')), unique.length),
     ...langs.map(flagChip),
     regions.length ? '<span class="chip-sep" aria-hidden="true"></span>' : '',
     ...regions.map(flagChip),
@@ -387,7 +393,7 @@ function applyFilter() {
       const p = pokemonById.get(c.pokemonId);
       return (p && pokemonMatches(p)) || cardMatches(c);
     });
-    renderCardGrid(list.slice().sort(SORTS[sortSelect.value] || SORTS.newest));
+    renderCardGrid(dedupe(list).sort(SORTS[sortSelect.value] || SORTS.newest));
     return;
   }
 

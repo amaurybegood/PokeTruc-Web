@@ -66,12 +66,22 @@
         if (d < r) off[i] = r - Math.sqrt(r * r - (r - d) * (r - d));
       }
       // Seed an uneven thin layer, as if it had been snowing for a while.
-      p = { h: new Float32Array(n), r, off };
+      p = { h: new Float32Array(n), r, off, hid: new Uint8Array(n) };
       const a = Math.random() * 6, b = Math.random() * 6;
       for (let i = 0; i < n; i++) p.h[i] = cap(p, i) * (0.5 + 0.15 * Math.sin(i * 0.21 + a) + 0.1 * Math.sin(i * 0.53 + b));
       piles.set(el, p);
     }
     return p;
+  }
+  // Columns whose base is covered by something above the element (search panel, sticky bar, menus):
+  // the canvas ignores the pointer, so elementFromPoint returns what is really on top.
+  function occlude(el, b, p) {
+    const n = p.h.length, step = b.width / n, k = Math.max(1, Math.round(16 / step)); // one sample every ~16 px
+    for (let i = 0; i < n; i += k) {
+      const j = Math.min(n - 1, i + (k >> 1));
+      const hit = document.elementFromPoint(b.left + (j + 0.5) * step, b.top + p.off[j] + 1);
+      p.hid.fill(hit && el.contains(hit) ? 0 : 1, i, i + k);
+    }
   }
   function deposit(p, i, r) {
     for (let k = -2; k <= 2; k++) {
@@ -86,7 +96,7 @@
     return th === 'dark' || (th !== 'light' && mqDark.matches);
   };
 
-  let raf = 0, last = 0;
+  let raf = 0, last = 0, occT = 0;
   // Wind: calm most of the time, now and then a gust of a few seconds to one side.
   let wind = 0, gust = 0, gustT = 4 + Math.random() * 6;
   function frame(t) {
@@ -103,9 +113,15 @@
     ctx.clearRect(0, 0, W, H);
 
     const ledges = [];
+    // Occlusion refreshed every 100 ms, and every frame while scrolling (see the scroll listener).
+    const occ = (occT -= dt) <= 0;
+    if (occ) occT = 0.1;
     visible.forEach(el => {
       const b = el.getBoundingClientRect();
-      if (b.width > 12 && b.bottom > 0 && b.top < H) ledges.push([b, pileOf(el, b.width)]);
+      if (b.width <= 12 || b.bottom <= 0 || b.top >= H) return;
+      const p = pileOf(el, b.width);
+      if (occ) occlude(el, b, p);
+      ledges.push([b, p]);
     });
 
     // Falling flakes: a flake crossing a pile line lands on it (most of the time).
@@ -126,7 +142,7 @@
         const i = Math.min(p.h.length - 1, ((x - b.left) / b.width * p.h.length) | 0);
         const line = b.top + p.off[i] - p.h[i];
         if (y0 < line && f.y >= line) {
-          if (Math.random() < 0.6) { deposit(p, i, f.r); landed = true; }
+          if (!p.hid[i] && Math.random() < 0.6) { deposit(p, i, f.r); landed = true; }
           break;
         }
       }
@@ -156,16 +172,21 @@
     ctx.shadowBlur = 5;
     ctx.shadowOffsetY = 1.5;
     for (const [b, p] of ledges) {
-      const n = p.h.length, step = b.width / n, y = b.top + 1;
-      const top = new Path2D();
-      top.moveTo(b.left, y + p.r);
-      for (let i = 0; i < n; i++) top.lineTo(b.left + (i + 0.5) * step, y + p.off[i] - p.h[i]);
-      top.lineTo(b.right, y + p.r);
-      // Close along the element's own top edge (corner arcs included), not a straight chord.
-      const cap = new Path2D(top);
-      for (let i = n - 1; i >= 0; i--) cap.lineTo(b.left + (i + 0.5) * step, y + p.off[i]);
-      ctx.fill(cap);
-      if (!dark) ctx.stroke(top);
+      const n = p.h.length, step = b.width / n, y = b.top + 1, X = i => b.left + (i + 0.5) * step;
+      // One shape per uncovered run of columns.
+      for (let s = 0, e = 0; s < n; s = e + 1) {
+        if (p.hid[s]) { e = s; continue; }
+        for (e = s; e + 1 < n && !p.hid[e + 1]; e++);
+        const top = new Path2D();
+        if (s === 0) top.moveTo(b.left, y + p.r);
+        for (let i = s; i <= e; i++) top.lineTo(X(i), y + p.off[i] - p.h[i]);
+        if (e === n - 1) top.lineTo(b.right, y + p.r);
+        // Close along the element's own top edge (corner arcs included), not a straight chord.
+        const cap = new Path2D(top);
+        for (let i = e; i >= s; i--) cap.lineTo(X(i), y + p.off[i]);
+        ctx.fill(cap);
+        if (!dark) ctx.stroke(top);
+      }
     }
     ctx.shadowColor = 'transparent';
   }
@@ -228,6 +249,8 @@
   scan();
   setInterval(scan, 2000); // ponytail: periodic rescan picks up grids rendered later (infinite scroll); a MutationObserver if it ever lags
   addEventListener('resize', resize);
+  // Piles slide under the sticky toolbar while scrolling: re-check what covers them on the next frame.
+  addEventListener('scroll', () => { occT = 0; }, { passive: true, capture: true });
   document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
   sync();
 })();
