@@ -23029,6 +23029,21 @@
     "region": "western"
   },
   {
+    "pokemonId": 180,
+    "name": "Gem Pack Vol. 8",
+    "imageName": "180_Flaaffy_scn_cbb8c_0607",
+    "rarity": "Illustration Rare",
+    "description": "https://www.pokebeach.com/2026/12/gem-pack-vol-8-to-release-in-china-featuring-exclusive-flaaffy",
+    "languages": ["🇨🇳"],
+    "year": 2027,
+    "artist": "miki kudo",
+    "setNumber": "CBB8C 0607",
+    "series": "Scarlet & Violet",
+    "releaseDate": "2027-01-15",
+    "energyType": "Lightning",
+    "stage": "stage1"
+  },
+  {
     "pokemonId": 199,
     "name": "Unnumbered Promos",
     "imageName": "199_Slowking_jpn_unp_101",
@@ -23283,5 +23298,117 @@
       }
     },
     "pricesDate": "2026-12-07"
+  },
+  {
+    "pokemonId": 237,
+    "name": "Call of Legends",
+    "imageName": "237_Hitmontop_col1_8",
+    "rarity": "Holo Rare",
+    "description": "",
+    "languages": [
+      "🇬🇧",
+      "🇩🇪",
+      "🇫🇷",
+      "🇮🇹"
+    ],
+    "year": 2011,
+    "artist": "Shigenori Negishi",
+    "setNumber": "COL1 8",
+    "series": "HeartGold & SoulSilver",
+    "releaseProduct": "Retort Theme Deck",
+    "releaseDate": "2011-02-09",
+    "energyType": "Fighting",
+    "stage": "basic",
+    "variants": [
+      "Holo",
+      "Reverse Holo",
+      "Normal"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 8.41,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Call-of-Legends/Hitmontop-CL8"
+      },
+      "tcgplayer": {
+        "price": 7.89,
+        "url": "https://www.tcgplayer.com/product/125061"
+      },
+      "ebay": {
+        "price": 5.75,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Call+of+Legends+Hitmontop+8&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-20",
+    "region": "western"
+  },
+  {
+    "pokemonId": 237,
+    "name": "Pokémon VS",
+    "imageName": "237_Hitmontop_jpn_versus1_86",
+    "rarity": "Common",
+    "description": "",
+    "languages": [
+      "🇯🇵"
+    ],
+    "year": 2001,
+    "artist": "Yuka Morii",
+    "setNumber": "VERSUS1 86",
+    "series": "VS",
+    "releaseDate": "2001-08-10",
+    "energyType": "Fighting",
+    "stage": "basic",
+    "variants": [
+      "1st Edition"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 82.32,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pokemon-CardVS/Brunos-Hitmontop"
+      },
+      "tcgplayer": {
+        "price": 159,
+        "url": "https://www.tcgplayer.com/product/631867"
+      },
+      "ebay": {
+        "price": 10.69,
+        "url": "https://www.ebay.com/sch/Japanese+Bruno's%20Hitmontop+86+Pok%C3%A9mon%20VS"
+      }
+    },
+    "pricesDate": "2026-12-20"
+  },
+  {
+    "pokemonId": 262,
+    "name": "Movie Commemoration VS Pack",
+    "imageName": "262_Mightyena_jpn_mcvs1_12",
+    "rarity": "No Rarity",
+    "description": "",
+    "languages": [
+      "🇯🇵"
+    ],
+    "year": 2003,
+    "artist": "Mitsuhiro Arita",
+    "setNumber": "MCVS1 12",
+    "series": "Movie Commemorations",
+    "releaseDate": "2003-07-19",
+    "energyType": "Darkness",
+    "stage": "basic",
+    "variants": [
+      "Normal"
+    ],
+    "prices": {
+      "cardmarket": {
+        "price": 10.66,
+        "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Movie-Commemoration-VS-Pack/Butlers-Mightyena"
+      },
+      "tcgplayer": {
+        "price": 24.48,
+        "url": "https://www.tcgplayer.com/product/613836"
+      },
+      "ebay": {
+        "price": 15.79,
+        "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Japanese+Movie+Commemoration+VS+Pack+Butler's+Mightyena+12&LH_Complete=1&LH_Sold=1"
+      }
+    },
+    "pricesDate": "2026-12-20"
   }
 ]

@@ -2054,6 +2054,19 @@
     "researchStatus": "in_progress"
   },
   {
+    "id": 180,
+    "name": {
+      "en": "Flaaffy",
+      "fr": "Lainergie",
+      "jp": "モココ",
+      "ko": "보송송",
+      "zh": "茸茸羊"
+    },
+    "imageName": "flaaffy",
+    "generation": 2,
+    "researchStatus": "done"
+  },
+  {
     "id": 194,
     "name": {
       "en": "Wooper",
@@ -2141,6 +2154,19 @@
       "zh": "壶壶"
     },
     "imageName": "shuckle",
+    "generation": 2,
+    "researchStatus": "done"
+  },
+  {
+    "id": 237,
+    "name": {
+      "en": "Hitmontop",
+      "fr": "Kapoera",
+      "jp": "カポエラー",
+      "ko": "카포에라",
+      "zh": "战舞郎"
+    },
+    "imageName": "hitmontop",
     "generation": 2,
     "researchStatus": "done"
   },
@@ -2258,6 +2284,19 @@
       "zh": "水跃鱼"
     },
     "imageName": "mudkip",
+    "generation": 3,
+    "researchStatus": "done"
+  },
+  {
+    "id": 262,
+    "name": {
+      "en": "Mightyena",
+      "fr": "Grahyèna",
+      "jp": "グラエナ",
+      "ko": "그라에나",
+      "zh": "大狼犬"
+    },
+    "imageName": "mightyena",
     "generation": 3,
     "researchStatus": "done"
   },
